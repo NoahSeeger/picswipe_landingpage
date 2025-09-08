@@ -12,7 +12,7 @@ export default function AndroidWaitlist() {
         </h1>
 
         <p className="text-xl text-gray-600 mb-12 max-w-lg mx-auto">
-          brainrot is currently available on iOS. Join our waitlist to be the first to know when we launch on Android.
+          Picswipe is currently available on iOS. Join our waitlist to be the first to know when we launch on Android.
         </p>
 
         {/* Google Forms Embedding */}

@@ -6,12 +6,12 @@ export default function Header() {
       <a href="/" className="flex items-center gap-3 transition-transform duration-200 hover:scale-105">
         <Image
           src="/logo.png"
-          alt="brainrot logo"
+          alt="PicSwipe logo"
           width={40}
           height={40}
           className="rounded-lg"
         />
-        <span className="text-2xl font-bold text-gray-900">brainrot</span>
+        <span className="text-2xl font-bold text-gray-900">PicSwipe</span>
       </a>
     </header>
   );

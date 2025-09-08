@@ -16,12 +16,12 @@ export default function HeroSection() {
 
       {/* Main Headline */}
       <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 leading-tight px-4">
-        Your screen is stealing your life.
+        Your gallery is a mess.
       </h1>
 
       {/* Subheadline */}
       <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-red-500 mb-12 leading-tight px-4">
-        Let's take it back.
+        Let's clean it up.
       </h2>
 
       {/* Download Buttons */}
@@ -32,7 +32,7 @@ export default function HeroSection() {
         <div className="w-full max-w-[300px] flex justify-center">
           <Image
             src="/phone-mockup.png"
-            alt="brainrot app interface showing screen time tracking"
+            alt="PicSwipe app interface showing photo cleanup with swipe gestures"
             width={300}
             height={600}
             className="w-auto h-auto max-w-full max-h-[600px] object-contain"
