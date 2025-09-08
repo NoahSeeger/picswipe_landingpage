@@ -21,7 +21,7 @@ export default function HeroSection() {
 
       {/* Subheadline */}
       <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-red-500 mb-12 leading-tight px-4">
-        Let's clean it up.
+        Let&apos;s clean it up.
       </h2>
 
       {/* Download Buttons */}

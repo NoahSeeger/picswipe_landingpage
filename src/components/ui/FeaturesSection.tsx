@@ -5,8 +5,8 @@ export default function FeaturesSection() {
 
       <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Swipe to sort */}
-        <div className="text-center p-6 sm:p-8 border border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-white cursor-pointer">
-          <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300 hover:bg-blue-200">
+        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
+          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
             <div className="text-2xl">👆</div>
           </div>
           <h3 className="text-xl font-bold text-gray-900 mb-4">Swipe to sort</h3>
@@ -16,19 +16,19 @@ export default function FeaturesSection() {
         </div>
 
         {/* Smart organization */}
-        <div className="text-center p-6 sm:p-8 border border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-white cursor-pointer">
-          <div className="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300 hover:bg-gray-200">
+        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
+          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
             <div className="text-2xl">📁</div>
           </div>
           <h3 className="text-xl font-bold text-gray-900 mb-4">Smart organization</h3>
           <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-            Sort by year, month, or specific albums like "Vacation 2023"
+            Sort by year, month, or specific albums like &quot;Vacation 2023&quot;
           </p>
         </div>
 
         {/* Safe review */}
-        <div className="text-center p-6 sm:p-8 border border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-white cursor-pointer">
-          <div className="w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300 hover:bg-pink-200">
+        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
+          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
             <div className="text-2xl">✅</div>
           </div>
           <h3 className="text-xl font-bold text-gray-900 mb-4">Safe review</h3>

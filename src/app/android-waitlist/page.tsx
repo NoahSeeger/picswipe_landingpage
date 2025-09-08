@@ -1,4 +1,5 @@
 import Header from '../../components/layout/Header';
+import Link from 'next/link';
 
 export default function AndroidWaitlist() {
   return (
@@ -32,13 +33,13 @@ export default function AndroidWaitlist() {
 
         {/* Back to Home Link */}
         <div className="mt-12">
-          <a
+          <Link
             href="/"
             className="inline-flex items-center gap-2 text-gray-600 hover:text-gray-900 transition-colors"
           >
             <span>←</span>
             <span>Back to Home</span>
-          </a>
+          </Link>
         </div>
       </div>
     </div>
