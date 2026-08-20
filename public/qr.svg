@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="448" height="448" viewBox="0 0 512 512" xml:space="preserve">
+<desc>Created with Fabric.js 5.3.0</desc>
+<defs>
+</defs>
+<rect x="0" y="0" width="100%" height="100%" fill="rgba(16, 164, 62, 0)"></rect>
+<g transform="matrix(1 0 0 1 256 256)"  >
+<g style=""   >
+		<g transform="matrix(1 0 0 1 0 0)" clip-path="url(#CLIPPATH_1)"  >
+<clipPath id="CLIPPATH_1" >
+	<rect transform="matrix(1 0 0 1 0 0)" id="clip-path-background-color-1" x="-224" y="-224" rx="0" ry="0" width="448" height="448" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(16,164,62); fill-opacity: 0; fill-rule: nonzero; opacity: 1;"  x="-224" y="-224" rx="0" ry="0" width="448" height="448" />
+</g>
+		<g transform="matrix(1 0 0 1 0 0)" clip-path="url(#CLIPPATH_2)"  >
+<clipPath id="CLIPPATH_2" >
+		<circle transform="matrix(1 0 0 1 -78.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -208.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -195.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -182.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -169.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -156.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -143.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -130.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -117.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -104.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -91.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -78.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -65.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -52.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 -39.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 -26.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 -13.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 -0.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 12.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 25.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 38.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 51.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 64.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 77.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -182.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 90.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -208.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -195.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -169.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -156.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -143.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -130.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -117.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 103.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 116.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 51.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 129.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 142.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 129.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 155.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 168.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -78.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 64.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 207.5 181.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -91.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 25.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 38.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 116.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 155.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 168.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 181.5 194.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -104.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -65.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -52.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -39.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -26.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -13.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 -0.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 12.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 77.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 90.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 103.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 142.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+		<circle transform="matrix(1 0 0 1 194.5 207.5)" id="clip-path-dot-color-1" cx="0" cy="0" r="6.5" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-224" y="-224" rx="0" ry="0" width="448" height="448" />
+</g>
+		<g transform="matrix(1 0 0 1 -169.5 -169.5)" clip-path="url(#CLIPPATH_3)"  >
+<clipPath id="CLIPPATH_3" >
+	<path transform="matrix(1 0 0 1 0 0) translate(-54.5, -54.5)" id="clip-path-corners-square-color-0-0-1" d="M 9 41.5 L 9 67.5 C 9 85.44925436950079 23.55074563049921 100 41.5 100 L 67.5 100 C 85.44925436950079 100 100 85.44925436950079 100 67.5 L 100 41.5 C 100 23.55074563049921 85.44925436950079 9 67.5 9 L 41.5 9 C 23.55074563049921 9 9 23.55074563049921 9 41.5 M 41.5 22 L 67.5 22 C 78.26955262170047 22 87 30.730447378299523 87 41.5 L 87 67.5 C 87 78.26955262170047 78.26955262170047 87 67.5 87 L 41.5 87 C 30.73044737829953 87 22 78.26955262170047 22 67.5 L 22 41.5 C 22 30.73044737829953 30.73044737829953 22 41.5 22" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-45.5" y="-45.5" rx="0" ry="0" width="91" height="91" />
+</g>
+		<g transform="matrix(1 0 0 1 -169.5 -169.5)" clip-path="url(#CLIPPATH_4)"  >
+<clipPath id="CLIPPATH_4" >
+		<path transform="matrix(0 -1 1 0 -13 -13) translate(-41.5, -41.5)" id="clip-path-corners-dot-color-0-0-1" d="M 35 35 L 35 48 L 48 48 C 48 40.820298252199684 42.179701747800316 35 35 35" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 -13)" id="clip-path-corners-dot-color-0-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(1 0 0 1 13 -13) translate(-67.5, -41.5)" id="clip-path-corners-dot-color-0-0-1" d="M 61 35 L 61 48 L 74 48 C 74 40.820298252199684 68.17970174780031 35 61 35" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 -13 0)" id="clip-path-corners-dot-color-0-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 0 0)" id="clip-path-corners-dot-color-0-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 13 0)" id="clip-path-corners-dot-color-0-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(-1 0 0 -1 -13 13) translate(-41.5, -67.5)" id="clip-path-corners-dot-color-0-0-1" d="M 35 61 L 35 74 L 48 74 C 48 66.82029825219969 42.179701747800316 61 35 61" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 13)" id="clip-path-corners-dot-color-0-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(0 1 -1 0 13 13) translate(-67.5, -67.5)" id="clip-path-corners-dot-color-0-0-1" d="M 61 61 L 61 74 L 74 74 C 74 66.82029825219969 68.17970174780031 61 61 61" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-19.5" y="-19.5" rx="0" ry="0" width="39" height="39" />
+</g>
+		<g transform="matrix(1 0 0 1 168.5 -169.5)" clip-path="url(#CLIPPATH_5)"  >
+<clipPath id="CLIPPATH_5" >
+	<path transform="matrix(0 1 -1 0 0 0) translate(-392.5, -54.5)" id="clip-path-corners-square-color-1-0-1" d="M 347 41.5 L 347 67.5 C 347 85.44925436950079 361.5507456304992 100 379.5 100 L 405.5 100 C 423.4492543695008 100 438 85.44925436950079 438 67.5 L 438 41.5 C 438 23.55074563049921 423.4492543695008 9 405.5 9 L 379.5 9 C 361.5507456304992 9 347 23.55074563049921 347 41.5 M 379.5 22 L 405.5 22 C 416.2695526217005 22 425 30.730447378299523 425 41.5 L 425 67.5 C 425 78.26955262170047 416.2695526217005 87 405.5 87 L 379.5 87 C 368.7304473782995 87 360 78.26955262170047 360 67.5 L 360 41.5 C 360 30.73044737829953 368.7304473782995 22 379.5 22" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-45.5" y="-45.5" rx="0" ry="0" width="91" height="91" />
+</g>
+		<g transform="matrix(1 0 0 1 168.5 -169.5)" clip-path="url(#CLIPPATH_6)"  >
+<clipPath id="CLIPPATH_6" >
+		<path transform="matrix(0 -1 1 0 -13 -13) translate(-379.5, -41.5)" id="clip-path-corners-dot-color-1-0-1" d="M 373 35 L 373 48 L 386 48 C 386 40.820298252199684 380.1797017478003 35 373 35" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 -13)" id="clip-path-corners-dot-color-1-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(1 0 0 1 13 -13) translate(-405.5, -41.5)" id="clip-path-corners-dot-color-1-0-1" d="M 399 35 L 399 48 L 412 48 C 412 40.820298252199684 406.1797017478003 35 399 35" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 -13 0)" id="clip-path-corners-dot-color-1-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 0 0)" id="clip-path-corners-dot-color-1-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 13 0)" id="clip-path-corners-dot-color-1-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(-1 0 0 -1 -13 13) translate(-379.5, -67.5)" id="clip-path-corners-dot-color-1-0-1" d="M 373 61 L 373 74 L 386 74 C 386 66.82029825219969 380.1797017478003 61 373 61" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 13)" id="clip-path-corners-dot-color-1-0-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(0 1 -1 0 13 13) translate(-405.5, -67.5)" id="clip-path-corners-dot-color-1-0-1" d="M 399 61 L 399 74 L 412 74 C 412 66.82029825219969 406.1797017478003 61 399 61" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-19.5" y="-19.5" rx="0" ry="0" width="39" height="39" />
+</g>
+		<g transform="matrix(1 0 0 1 -169.5 168.5)" clip-path="url(#CLIPPATH_7)"  >
+<clipPath id="CLIPPATH_7" >
+	<path transform="matrix(0 -1 1 0 0 0) translate(-54.5, -392.5)" id="clip-path-corners-square-color-0-1-1" d="M 9 379.5 L 9 405.5 C 9 423.4492543695008 23.55074563049921 438 41.5 438 L 67.5 438 C 85.44925436950079 438 100 423.4492543695008 100 405.5 L 100 379.5 C 100 361.5507456304992 85.44925436950079 347 67.5 347 L 41.5 347 C 23.55074563049921 347 9 361.5507456304992 9 379.5 M 41.5 360 L 67.5 360 C 78.26955262170047 360 87 368.7304473782995 87 379.5 L 87 405.5 C 87 416.2695526217005 78.26955262170047 425 67.5 425 L 41.5 425 C 30.73044737829953 425 22 416.2695526217005 22 405.5 L 22 379.5 C 22 368.7304473782995 30.73044737829953 360 41.5 360" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-45.5" y="-45.5" rx="0" ry="0" width="91" height="91" />
+</g>
+		<g transform="matrix(1 0 0 1 -169.5 168.5)" clip-path="url(#CLIPPATH_8)"  >
+<clipPath id="CLIPPATH_8" >
+		<path transform="matrix(0 -1 1 0 -13 -13) translate(-41.5, -379.5)" id="clip-path-corners-dot-color-0-1-1" d="M 35 373 L 35 386 L 48 386 C 48 378.8202982521997 42.179701747800316 373 35 373" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 -13)" id="clip-path-corners-dot-color-0-1-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(1 0 0 1 13 -13) translate(-67.5, -379.5)" id="clip-path-corners-dot-color-0-1-1" d="M 61 373 L 61 386 L 74 386 C 74 378.8202982521997 68.17970174780031 373 61 373" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 -13 0)" id="clip-path-corners-dot-color-0-1-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 0 0)" id="clip-path-corners-dot-color-0-1-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<rect transform="matrix(1 0 0 1 13 0)" id="clip-path-corners-dot-color-0-1-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(-1 0 0 -1 -13 13) translate(-41.5, -405.5)" id="clip-path-corners-dot-color-0-1-1" d="M 35 399 L 35 412 L 48 412 C 48 404.8202982521997 42.179701747800316 399 35 399" stroke-linecap="round" />
+		<rect transform="matrix(1 0 0 1 0 13)" id="clip-path-corners-dot-color-0-1-1" x="-6.5" y="-6.5" rx="0" ry="0" width="13" height="13" />
+		<path transform="matrix(0 1 -1 0 13 13) translate(-67.5, -405.5)" id="clip-path-corners-dot-color-0-1-1" d="M 61 399 L 61 412 L 74 412 C 74 404.8202982521997 68.17970174780031 399 61 399" stroke-linecap="round" />
+</clipPath>
+<rect style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(23,23,23); fill-rule: nonzero; opacity: 1;"  x="-19.5" y="-19.5" rx="0" ry="0" width="39" height="39" />
+</g>
+</g>
+</g>
+</svg>

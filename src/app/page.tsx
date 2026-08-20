@@ -1,19 +1,25 @@
-import Header from '../components/layout/Header';
-import HeroSection from '../components/ui/HeroSection';
-import FeaturesSection from '../components/ui/FeaturesSection';
-import CTASection from '../components/ui/CTASection';
-import FAQSection from '../components/ui/FAQSection';
-import Footer from '../components/layout/Footer';
+import Header from "../components/layout/Header";
+import HeroSection from "../components/ui/HeroSection";
+import AppShowcaseSection from "../components/ui/AppShowcaseSection";
+import FeaturesSection from "../components/ui/FeaturesSection";
+import ReviewsSection from "../components/ui/ReviewsSection";
+import CTASection from "../components/ui/CTASection";
+import FAQSection from "../components/ui/FAQSection";
+import Footer from "../components/layout/Footer";
+import ScrollQrWidget from "../components/ui/ScrollQrWidget";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#f8f8f6]">
+    <main className="site-shell">
       <Header />
       <HeroSection />
+      <AppShowcaseSection />
       <FeaturesSection />
-      <CTASection />
       <FAQSection />
+      <CTASection />
+      <ReviewsSection />
       <Footer />
-    </div>
+      <ScrollQrWidget />
+    </main>
   );
 }

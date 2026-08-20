@@ -13,6 +13,8 @@
 # testing
 /coverage
 
+/inspo
+
 # next.js
 /.next/
 /out/

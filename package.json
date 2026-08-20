@@ -12,6 +12,7 @@
     "@next/font": "^14.2.15",
     "@prisma/client": "^6.4.1",
     "@supabase/supabase-js": "^2.49.1",
+    "lucide-react": "^1.33.0",
     "motion": "^12.4.10",
     "next": "15.2.1",
     "react": "^19.0.0",

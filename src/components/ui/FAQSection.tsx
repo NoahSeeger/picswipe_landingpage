@@ -1,82 +1,62 @@
-'use client';
-
-import { useState } from 'react';
-
+"use client";
+import { useState } from "react";
 const faqs = [
-  {
-    question: "What is PicSwipe?",
-    answer: "PicSwipe helps you clean up your gallery – easily, quickly, and without stress. You can swipe through your photos just like on Tinder, but for your gallery. Swipe right to keep, left to delete."
-  },
-  {
-    question: "How much does PicSwipe cost?",
-    answer: "PicSwipe is free to download and use with a generous daily swipe limit. If you exceed the limit, you can continue organizing with our premium plans: Monthly subscription for €2.99 or a one-time Lifetime purchase for €10."
-  },
-  {
-    question: "How does PicSwipe protect my privacy?",
-    answer: "All photo processing happens locally on your device. Your photos never leave your phone, and we don't have access to any of your personal images or data."
-  },
-  {
-    question: "Can I organize photos by albums?",
-    answer: "Yes! You can either sort your entire gallery by year and month, or select specific albums like 'Vacation 2023' or 'Family' to organize them separately."
-  },
-  {
-    question: "What happens if I accidentally swipe wrong?",
-    answer: "Don't worry! PicSwipe includes a review step at the end where you can see all photos marked for deletion before anything is permanently removed. You can always change your mind."
-  },
-  {
-    question: "How does the swiping work?",
-    answer: "Just like dating apps - swipe right on photos you want to keep, swipe left on photos you want to delete. It's intuitive and fast, making photo cleanup actually enjoyable."
-  },
-  {
-    question: "Can I undo deletions?",
-    answer: "Once you confirm the final deletion, photos are permanently removed from your device. However, the review step ensures you can check everything before confirming."
-  },
-  {
-    question: "What devices does PicSwipe support?",
-    answer: "PicSwipe is currently available for iOS devices. Android support is in development - join our waitlist to be notified when it's available."
-  },
-  {
-    question: "Is PicSwipe available for Android?",
-    answer: "Android support is currently in development. Join our waitlist to be the first to know when the Android version is released."
-  },
-  {
-    question: "Who developed PicSwipe?",
-    answer: "Hi! I'm Noah, a computer science student from Germany who developed PicSwipe as a side project. I experienced the same photo organization problem myself and decided to build an app that actually helps. I'm working on PicSwipe alone while studying, so if you have feedback or suggestions, I'd love to hear from you!"
-  }
+  [
+    "What is PicSwipe?",
+    "PicSwipe is a photo clean-up app for iPhone and iPad. It turns a packed gallery into simple, focused swipe sessions.",
+  ],
+  [
+    "Do my photos leave my device?",
+    "No. PicSwipe processes your selections on your device. Your photos are not uploaded to a PicSwipe server.",
+  ],
+  [
+    "What happens when I swipe left?",
+    "A photo is marked for deletion. You can review every marked photo before confirming, so nothing disappears by accident.",
+  ],
+  [
+    "Can I clean up a specific album?",
+    "Yes. You can work through your full library or focus on individual albums and dates.",
+  ],
+  [
+    "Is PicSwipe available for Android?",
+    "PicSwipe is currently built for iPhone and iPad. There is no Android version at the moment.",
+  ],
+  [
+    "What does PicSwipe cost?",
+    "PicSwipe is free to download. Any optional premium offers are clearly shown in the app before you buy.",
+  ],
 ];
-
 export default function FAQSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
-
-  const toggleFAQ = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
-
+  const [open, setOpen] = useState<number | null>(0);
   return (
-    <section id="faq" className="px-6 py-16 bg-gray-50">
-      <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">PicSwipe FAQ</h2>
-          <p className="text-gray-600">Everything you need to know about cleaning up your photo gallery</p>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div key={index} className="bg-white rounded-lg border border-gray-200 overflow-hidden transition-all duration-200 hover:shadow-md">
+    <section
+      id="faq"
+      className="scroll-mt-24 px-4 pt-24 md:px-10 md:pt-[112px]"
+    >
+      <div className="mx-auto max-w-[1072px]">
+        <h2 className="mb-7 text-[30px] font-bold leading-none tracking-[-.03em] md:text-[38px]">
+          FAQs
+        </h2>
+        <div className="border-t border-black/[.09]">
+          {faqs.map(([question, answer], index) => (
+            <div className="border-b border-black/[.09]" key={question}>
               <button
-                className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 transition-colors duration-200"
-                onClick={() => toggleFAQ(index)}
+                onClick={() => setOpen(open === index ? null : index)}
+                className="flex w-full items-center justify-between gap-6 py-[21px] text-left text-[17px] font-medium tracking-[-.01em]"
+                aria-expanded={open === index}
               >
-                <span className="font-medium text-gray-900 pr-4">{faq.question}</span>
-                <span className="text-gray-400 flex-shrink-0 transition-transform duration-200" style={{ transform: openIndex === index ? 'rotate(45deg)' : 'rotate(0deg)' }}>
+                <span>{question}</span>
+                <span
+                  className={`flex w-6 flex-shrink-0 items-center justify-center text-[21px] font-normal text-[#15161a] transition-transform ${open === index ? "rotate-45" : ""}`}
+                >
                   +
                 </span>
               </button>
-              <div className={`overflow-hidden transition-all duration-300 ${openIndex === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
-                <div className="px-6 pb-4">
-                  <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
-                </div>
-              </div>
+              {open === index && (
+                <p className="max-w-[860px] pb-[21px] pr-8 text-[15px] leading-[1.6] text-[#6c707b] md:pr-12">
+                  {answer}
+                </p>
+              )}
             </div>
           ))}
         </div>

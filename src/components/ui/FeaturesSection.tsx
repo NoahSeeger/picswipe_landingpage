@@ -1,40 +1,75 @@
+import {
+  ArrowLeftRight,
+  Check,
+  FolderOpen,
+  House,
+  RotateCcw,
+  Sparkles,
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+
+const features: { icon: LucideIcon; title: string; text: string }[] = [
+  {
+    icon: ArrowLeftRight,
+    title: "Swipe with intention",
+    text: "Keep favourites to the right. Let the clutter go to the left.",
+  },
+  {
+    icon: FolderOpen,
+    title: "Choose your focus",
+    text: "Clean your full library, a month, or one specific album.",
+  },
+  {
+    icon: RotateCcw,
+    title: "Undo in a second",
+    text: "Reconsidered? Bring a photo right back before you finish.",
+  },
+  {
+    icon: Check,
+    title: "Review before deleting",
+    text: "You always see every selection before anything is removed.",
+  },
+  {
+    icon: Sparkles,
+    title: "A little every day",
+    text: "Short sessions make even a huge camera roll feel manageable.",
+  },
+  {
+    icon: House,
+    title: "Private by default",
+    text: "Your photos stay on your device. Nothing is uploaded in between.",
+  },
+];
+
 export default function FeaturesSection() {
   return (
-    <section className="text-center px-6 py-16">
-      <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-16">Clean up with ease</h2>
-
-      <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-        {/* Swipe to sort */}
-        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
-          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
-            <div className="text-2xl">👆</div>
-          </div>
-          <h3 className="text-xl font-bold text-gray-900 mb-4">Swipe to sort</h3>
-          <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-            Just like Tinder, but for your photos. Swipe right to keep, left to delete.
-          </p>
-        </div>
-
-        {/* Smart organization */}
-        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
-          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
-            <div className="text-2xl">📁</div>
-          </div>
-          <h3 className="text-xl font-bold text-gray-900 mb-4">Smart organization</h3>
-          <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-            Sort by year, month, or specific albums like &quot;Vacation 2023&quot;
-          </p>
-        </div>
-
-        {/* Safe review */}
-        <div className="text-center p-6 sm:p-8 bg-white border-2 border-gray-200 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:bg-gray-50 cursor-pointer">
-          <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 transition-colors duration-300">
-            <div className="text-2xl">✅</div>
-          </div>
-          <h3 className="text-xl font-bold text-gray-900 mb-4">Safe review</h3>
-          <p className="text-gray-600 leading-relaxed text-sm sm:text-base">
-            Review everything before final deletion. Nothing gets deleted by accident.
-          </p>
+    <section
+      id="features"
+      className="scroll-mt-24 px-4 pb-9 pt-24 md:px-10 md:pt-[112px]"
+    >
+      <div className="mx-auto max-w-[1072px]">
+        <h2 className="mx-auto max-w-[700px] text-center text-[30px] font-bold leading-[1.08] tracking-[-.03em] md:text-[42px]">
+          Small swipes. A much lighter gallery.
+        </h2>
+        <div className="mt-14 grid grid-cols-1 gap-x-7 gap-y-11 sm:grid-cols-2 lg:grid-cols-3">
+          {features.map(({ icon: Icon, title, text }) => (
+            <article
+              key={title}
+              className="flex flex-col items-center gap-4 px-4 text-center"
+            >
+              <span className="flex h-[52px] w-[52px] items-center justify-center rounded-2xl bg-black/[.025] text-[#15161a]">
+                <Icon size={22} strokeWidth={1.8} aria-hidden="true" />
+              </span>
+              <div className="flex flex-col items-center gap-[10px]">
+                <h3 className="text-[18px] font-bold tracking-[-.02em]">
+                  {title}
+                </h3>
+                <p className="max-w-[290px] text-[15.5px] leading-[1.6] text-[#6c707b]">
+                  {text}
+                </p>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>
