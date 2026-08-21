@@ -46,6 +46,14 @@ export default function Footer() {
             A calmer way to decide what stays in your camera roll — and what
             does not.
           </p>
+          <a
+            href="https://noahseeger.de"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-link w-fit text-[13px] text-[#a1a5ae]"
+          >
+            A project by Noah Seeger ↗
+          </a>
         </div>
         <div className="flex flex-col gap-[15px]">
           <span className="text-[14px] font-semibold text-[#15161a]">
