@@ -23,30 +23,30 @@ export default function Header() {
           className="hidden items-center gap-0.5 text-[14px] font-medium lg:flex"
           aria-label="Main navigation"
         >
-          <a
-            href="#features"
+          <Link
+            href="/#features"
             className="rounded-full px-[10px] py-[6px] text-[#555b68] transition-colors hover:bg-black/[.04] hover:text-[#15161a]"
           >
             Features
-          </a>
-          <a
-            href="#reviews"
+          </Link>
+          <Link
+            href="/#reviews"
             className="rounded-full px-[10px] py-[6px] text-[#555b68] transition-colors hover:bg-black/[.04] hover:text-[#15161a]"
           >
             Reviews
-          </a>
-          <a
-            href="#faq"
+          </Link>
+          <Link
+            href="/#faq"
             className="rounded-full px-[10px] py-[6px] text-[#555b68] transition-colors hover:bg-black/[.04] hover:text-[#15161a]"
           >
             FAQ
-          </a>
-          <a
-            href="#tools"
+          </Link>
+          <Link
+            href="/#tools"
             className="rounded-full px-[10px] py-[6px] text-[#555b68] transition-colors hover:bg-black/[.04] hover:text-[#15161a]"
           >
             Tools
-          </a>
+          </Link>
         </nav>
         <a
           href="https://apps.apple.com/app/picswipe-delete-photos/id6749536503"

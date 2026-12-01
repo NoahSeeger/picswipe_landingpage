@@ -5,20 +5,15 @@ const importantLinks = [
     "Download",
     "https://apps.apple.com/app/picswipe-delete-photos/id6749536503",
   ],
-  ["Features", "#features"],
-  ["FAQ", "#faq"],
-  ["Reviews", "#reviews"],
+  ["Features", "/#features"],
+  ["FAQ", "/#faq"],
+  ["Reviews", "/#reviews"],
+  ["Photo clean-up guides", "/#guides-heading"],
 ];
 const companyLinks = [
-  [
-    "Privacy",
-    "https://www.termsfeed.com/live/a5c17f93-f7da-4bdc-a698-11c51e15600c",
-  ],
-  [
-    "Terms",
-    "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-  ],
-  ["Contact", "mailto:noahseeger@outlook.de?subject=PicSwipe%20Contact"],
+  ["Privacy", "/privacy"],
+  ["Terms", "/terms"],
+  ["Imprint", "/imprint"],
 ];
 
 export default function Footer() {
@@ -52,7 +47,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="footer-link w-fit text-[13px] text-[#a1a5ae]"
           >
-            A project by Noah Seeger ↗
+            A project by Noah Seeger
           </a>
         </div>
         <div className="flex flex-col gap-[15px]">
