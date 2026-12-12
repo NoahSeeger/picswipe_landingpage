@@ -10,11 +10,11 @@ const dmMono = DM_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'PicSwipe — Clean up your iPhone photo gallery',
+    default: 'PicSwipe: Delete Photos',
     template: '%s',
   },
   description:
-    'PicSwipe by Noah Seeger is an iPhone and iPad app for cleaning up and organising your photo gallery with a simple, private swipe workflow.',
+    'Swipe right to keep, left to delete. PicSwipe cleans up your iPhone photo library one photo at a time, with a review before anything is removed.',
   applicationName: 'PicSwipe',
   authors: [{ name: 'Noah Seeger', url: 'https://noahseeger.de' }],
   creator: 'Noah Seeger',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'PicSwipe — Clean up your iPhone photo gallery',
+    title: 'PicSwipe: Delete Photos',
     description:
       'Manually clean up and organise your iPhone photo gallery with PicSwipe by Noah Seeger.',
     url: '/',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'PicSwipe — Clean up your photo gallery',
+    title: 'PicSwipe: Delete Photos',
     description:
       'Swipe through photos, keep the memories, and clear the rest with PicSwipe.',
   },

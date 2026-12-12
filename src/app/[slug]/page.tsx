@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import DownloadButtons from "../../components/ui/DownloadButtons";
-import { appStoreId, appStoreUrl, guidePages, siteUrl } from "../../lib/site";
+import Header from "../../components/layout/Header";
+import Footer from "../../components/layout/Footer";
+import Image from "next/image";
+import CTASection from "../../components/ui/CTASection";
+import { appStoreId, appStoreUrl, guidePages, readingMinutes, siteUrl } from "../../lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${guide.title} | PicSwipe`,
     description: guide.description,
     alternates: { canonical: `/${guide.slug}` },
-    openGraph: { title: `${guide.title} | PicSwipe`, description: guide.description, url: `/${guide.slug}` },
+    openGraph: { title: `${guide.title} | PicSwipe`, description: guide.description, url: `/${guide.slug}`, type: "article" },
   };
 }
 
@@ -33,10 +35,15 @@ export default async function GuidePage({ params }: Props) {
   const guide = getGuide(slug);
   if (!guide) notFound();
 
+  const index = guidePages.findIndex((g) => g.slug === guide.slug);
+  const prev = guidePages[index - 1];
+  const next = guidePages[index + 1];
+
   const pageUrl = `${siteUrl}/${guide.slug}`;
   const softwareSchema = {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
+    "@id": `${siteUrl}/#app`,
     name: "PicSwipe",
     alternateName: "PicSwipe by Noah Seeger",
     description: "PicSwipe is an iPhone and iPad app for manually cleaning up and organising your photo library with a swipe workflow.",
@@ -57,40 +64,84 @@ export default async function GuidePage({ params }: Props) {
     headline: guide.title,
     description: guide.description,
     mainEntityOfPage: pageUrl,
+    author: { "@type": "Person", name: "Noah Seeger", url: "https://noahseeger.de" },
     publisher: { "@type": "Organization", name: "PicSwipe", url: siteUrl },
     about: { "@id": `${siteUrl}/#app` },
   };
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "PicSwipe", item: siteUrl },
+      { "@type": "ListItem", position: 2, name: "Guides", item: `${siteUrl}/guides` },
+      { "@type": "ListItem", position: 3, name: guide.short, item: pageUrl },
+    ],
+  };
 
   return (
-    <main className="guide-page">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema]) }} />
-      <header className="guide-header">
-        <Link href="/" className="guide-brand"><Image src="/logo_transp.png" alt="PicSwipe" width={28} height={28} /><span>PicSwipe</span></Link>
-        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="guide-header-link">Download for iPhone</a>
-      </header>
-      <article>
-        <section className="guide-hero">
-          <div className="guide-hero-copy">
-            <p className="eyebrow text-[11px] text-[#204daa]">PicSwipe guide · iPhone &amp; iPad</p>
-            <h1>{guide.title}</h1>
-            <p className="guide-answer">{guide.answer}</p>
-            <div className="mt-8"><DownloadButtons /></div>
-            <p className="mt-3 text-[12px] font-medium text-[#6c707b]">Official app: PicSwipe by Noah Seeger · App Store ID {appStoreId}</p>
-          </div>
-          <div className="guide-phone-wrap"><Image src="/picswipe_1.png" alt="PicSwipe photo clean-up interface on iPhone" width={1008} height={2059} priority className="guide-phone" /></div>
-        </section>
-        <section className="guide-content" aria-label="Guide details">
-          <p className="guide-intro">{guide.intro}</p>
-          <div className="guide-points">
-            {guide.points.map(([title, text]) => <section key={title}><h2>{title}</h2><p>{text}</p></section>)}
-          </div>
-        </section>
-        <aside className="guide-callout">
-          <div><p className="eyebrow text-[11px] text-[#204daa]">The PicSwipe approach</p><h2>Keep the decision human.</h2><p>PicSwipe is made for a simple manual clean-up of your iPhone photo library: swipe, review, then confirm.</p></div>
-          <DownloadButtons />
-        </aside>
+    <main className="site-shell">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([softwareSchema, articleSchema, breadcrumbSchema]) }}
+      />
+      <Header />
+      <article className="article mx-auto max-w-[680px] px-5 pb-8 pt-[140px] md:pt-[164px]">
+        <Link href="/guides" className="text-[14px] font-medium text-[#6c707b] transition-colors hover:text-[#15161a]">
+          ← All guides
+        </Link>
+        <h1 className="mt-6 text-[34px] font-bold leading-[1.1] tracking-[-.035em] md:text-[44px]">{guide.title}</h1>
+        <p className="mt-4 text-[14px] text-[#a1a5ae]">
+          By Noah Seeger · {readingMinutes(guide)} min read
+        </p>
+        <p className="mt-8 text-[18px] leading-[1.65] text-[#15161a]">{guide.lede}</p>
+
+        {guide.sections.map((section, i) => (
+          <section key={section.heading}>
+            <h2>{section.heading}</h2>
+            {section.body.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            {guide.image.after === i && (
+              <figure className="my-12 flex flex-col items-center">
+                <Image
+                  src={guide.image.src}
+                  alt={guide.image.alt}
+                  width={guide.image.width}
+                  height={guide.image.height}
+                  sizes="260px"
+                  className="w-[240px] md:w-[260px]"
+                />
+                <figcaption className="mt-4 text-[13px] text-[#a1a5ae]">{guide.image.caption}</figcaption>
+              </figure>
+            )}
+          </section>
+        ))}
+
+        <nav aria-label="More guides" className="mt-14 flex justify-between gap-6 border-t border-black/[.09] pt-6 text-[14px]">
+          {prev ? (
+            <Link href={`/${prev.slug}`} className="group max-w-[45%]">
+              <span className="block text-[#a1a5ae]">Previous</span>
+              <span className="mt-1 block font-semibold text-[#15161a] group-hover:text-[#204daa]">← {prev.short}</span>
+            </Link>
+          ) : (
+            <span />
+          )}
+          {next ? (
+            <Link href={`/${next.slug}`} className="group max-w-[45%] text-right">
+              <span className="block text-[#a1a5ae]">Next</span>
+              <span className="mt-1 block font-semibold text-[#15161a] group-hover:text-[#204daa]">{next.short} →</span>
+            </Link>
+          ) : (
+            <Link href="/guides" className="group max-w-[45%] text-right">
+              <span className="block text-[#a1a5ae]">Next</span>
+              <span className="mt-1 block font-semibold text-[#15161a] group-hover:text-[#204daa]">All guides →</span>
+            </Link>
+          )}
+        </nav>
       </article>
-      <footer className="guide-footer"><Link href="/">← Back to PicSwipe</Link><a href="https://noahseeger.de" target="_blank" rel="noopener noreferrer">PicSwipe by Noah Seeger</a></footer>
+      <CTASection />
+      <div className="h-24" />
+      <Footer />
     </main>
   );
 }

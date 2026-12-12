@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: siteUrl, lastModified: now, changeFrequency: "weekly", priority: 1 },
+    { url: `${siteUrl}/guides`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     ...guidePages.map((guide) => ({
       url: `${siteUrl}/${guide.slug}`,
       lastModified: now,

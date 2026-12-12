@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { guidePages } from "../../lib/site";
 
 const importantLinks = [
   [
@@ -8,7 +10,6 @@ const importantLinks = [
   ["Features", "/#features"],
   ["FAQ", "/#faq"],
   ["Reviews", "/#reviews"],
-  ["Photo clean-up guides", "/#guides-heading"],
 ];
 const companyLinks = [
   ["Privacy", "/privacy"],
@@ -19,7 +20,6 @@ const companyLinks = [
 export default function Footer() {
   return (
     <footer
-      id="tools"
       className="overflow-hidden border-t border-black/[.09] bg-white"
     >
       <div className="grid grid-cols-2 gap-11 px-6 pb-10 pt-14 md:grid-cols-[1.5fr_repeat(3,minmax(0,1fr))] md:px-14 lg:px-20">
@@ -65,12 +65,18 @@ export default function Footer() {
           ))}
         </div>
         <div className="flex flex-col gap-[15px]">
-          <span className="text-[14px] font-semibold text-[#15161a]">
-            Tools
-          </span>
-          <span className="text-[14px] leading-[1.6] text-[#a1a5ae]">
-            More useful tools are on the way.
-          </span>
+          <Link href="/guides" className="text-[14px] font-semibold text-[#15161a]">
+            Guides
+          </Link>
+          {guidePages.slice(0, 4).map((guide) => (
+            <a
+              href={`/${guide.slug}`}
+              key={guide.slug}
+              className="footer-link text-[14px] text-[#6c707b]"
+            >
+              {guide.short}
+            </a>
+          ))}
         </div>
         <div className="flex flex-col gap-[15px]">
           <span className="text-[14px] font-semibold text-[#15161a]">

@@ -42,10 +42,10 @@ export default function Header() {
             FAQ
           </Link>
           <Link
-            href="/#tools"
+            href="/guides"
             className="rounded-full px-[10px] py-[6px] text-[#555b68] transition-colors hover:bg-black/[.04] hover:text-[#15161a]"
           >
-            Tools
+            Guides
           </Link>
         </nav>
         <a
